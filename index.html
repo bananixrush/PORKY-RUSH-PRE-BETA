@@ -226,7 +226,7 @@ watch('hc','pop');watch('hm','pop2');
 new MutationObserver(()=>{$('os').querySelectorAll('b').forEach(b=>{const n=parseInt(b.textContent.replace(/\D/g,'')),pre=b.textContent[0]=='+'?'+':'',suf=b.textContent.includes(' m')?' m':'';if(!n)return;const t0=performance.now();(function s(now){const k=Math.min(1,(now-t0)/700);b.textContent=pre+Math.round(n*k)+suf;if(k<1)requestAnimationFrame(s)})(t0)})}).observe($('os'),{childList:true});
 for(let i=0;i<7;i++){const c=document.createElement('i');c.className='fc';c.style.cssText='left:'+(6+R()*84)+'%;top:'+(20+R()*28)+'%;animation-delay:'+(-R()*3)+'s';$('menu').appendChild(c)}
 /* ===== CLASIFICACIÓN ONLINE (Supabase) · ver supabase.sql ===== */
-const LB={url:'',key:''}; // ← pega aquí tu Project URL y tu anon key (nunca la service_role)
+const LB={url:'https://fernandeke11free-gif.github.io/PORKY-RUSH-PRE-BETA/',key:'#rrR9FeQd6pYua?'}; // ← pega aquí tu Project URL y tu anon key (nunca la service_role)
 const BAD=/(puta|mierda|cabron|pendej|nazi|hitler|fuck|shit|porn|sexo|verga|culo|zorra|negrata|violad|suicid)/;
 const MP={'á':'a','é':'e','í':'i','ó':'o','ú':'u','ü':'u','0':'o','1':'l','3':'e','4':'a','@':'a','$':'s','5':'s'};
 const okName=n=>n.length>=3&&n.length<=14&&/^[\p{L}\p{N}_ -]+$/u.test(n)&&!BAD.test(n.toLowerCase().replace(/[áéíóúü0134@$5]/g,c=>MP[c]).replace(/[ _-]/g,''));
